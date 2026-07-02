@@ -1,0 +1,64 @@
+/* Design tokens — ACME Seguros
+   Paleta calma e confiável (o cliente está estressado no "momento da verdade").
+   Contrastes verificados para WCAG AA sobre fundo branco/superfícies claras. */
+
+:root {
+  /* Marca */
+  --acme-900: #06303f;
+  --acme-800: #0b4f6c;
+  --acme-700: #0e6488;
+  --acme-600: #1481ad;
+  --acme-500: #2a9dc9;
+  --acme-100: #e2f2f8;
+  --acme-050: #f2f9fc;
+
+  /* Neutros */
+  --ink-900: #10232b;
+  --ink-700: #33474f;
+  --ink-500: #5c6b72;
+  --ink-400: #7d8a90;
+  --line: #dfe6e9;
+  --line-strong: #c4cfd3;
+  --surface: #ffffff;
+  --surface-2: #f6f9fa;
+  --bg: #eef3f5;
+
+  /* Semânticos */
+  --success-700: #1b7a45;
+  --success-100: #e0f4e8;
+  --warning-700: #9a6300;
+  --warning-100: #fdf1d8;
+  --danger-700: #b02a2a;
+  --danger-100: #fbe3e3;
+  --info-700: var(--acme-700);
+  --info-100: var(--acme-100);
+
+  /* Tipografia */
+  --font: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --fs-xs: 0.78rem;
+  --fs-sm: 0.88rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.18rem;
+  --fs-xl: 1.5rem;
+  --fs-2xl: 2rem;
+
+  /* Espaçamento */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+
+  /* Raio e sombra */
+  --radius: 12px;
+  --radius-sm: 8px;
+  --radius-lg: 18px;
+  --shadow-sm: 0 1px 2px rgba(6, 48, 63, 0.08);
+  --shadow: 0 4px 16px rgba(6, 48, 63, 0.10);
+  --shadow-lg: 0 12px 32px rgba(6, 48, 63, 0.14);
+
+  --maxw: 720px;
+  --maxw-wide: 1040px;
+}
